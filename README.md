@@ -21,6 +21,13 @@ I designed it in Figma and built it with Claude Code. This repository holds the 
   <img src="screenshots/home-hindi.png" width="200" alt="Home in Hindi">
 </p>
 
+<p align="center">
+  <img src="screenshots/launcher-widgets.png" width="260" alt="Fino's three home screen widgets on an Android home screen, showing a percentage of the budget left instead of rupees">
+  <br><sub>Home screen widgets in three sizes. They show a percentage unless you turn amounts on.</sub>
+</p>
+
+<sub>Screenshots from Android with a made-up month, not real data.</sub>
+
 ## What it does
 
 - **Log by hand:** a calculator keypad (`120+60` works), a name with suggestions, and a category. Expenses, income and money into goals.
